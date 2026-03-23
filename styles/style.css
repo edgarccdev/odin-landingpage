@@ -1,0 +1,87 @@
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    min-height: 100vh;
+}
+
+header {
+    background: #2F5D50;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    padding: 8px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: row;
+}
+
+a {
+    text-decoration: none;
+    padding: 24px;
+}
+ .ref-nav {
+    color: #F4F6F3;
+ }
+
+ .ref-nav:hover {
+    color: #F4F6F3;
+    background-color: #6B8F71;
+    border-radius: 4px;
+ }
+
+ .ref-nav:active {
+    color: #F4F6F3;
+    background-color: #2F5D50;
+    border-radius: 4px;
+ }
+
+main {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.initial-section {
+    display: flex;
+    flex-direction: column;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    background-size: cover;
+    background-image: url('../images/volcan-noche.jpg');
+    flex: 1;
+    padding: 10px;
+    gap: 10px;
+    color: #E6C770; /* #7DA2A9;*/
+}
+
+.btn {
+    width: 80px;
+    height: 30px;
+    color: #F4F6F3;
+    background-color: #8A8F8D;
+    border: none;
+    padding: 10px 15px;
+    align-content: center;
+    border-radius: 12px;
+    margin-top: 5px;
+}
+
+.btn:hover {
+    background-color: #6B8F71;
+    color: #F4F6F3;
+}
+
+footer {
+    background-color: #6B8F71;
+    height: 48px;
+    text-align: center;
+}
